@@ -4,19 +4,43 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ce1b7660-faae-41aa-ae97-1764ec9db97f" name="Changes" comment="Changed the webpage and backend to not refresh the site when updating the data instead just updating the html and js">
-      <change afterPath="$PROJECT_DIR$/src/main/resources/public/error/404.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/templates/error.html" afterDir="false" />
+    <list default="true" id="ce1b7660-faae-41aa-ae97-1764ec9db97f" name="Changes" comment="Implemented gloab error response page and 404 specific error page">
       <change beforePath="$PROJECT_DIR$/.gradle/8.7/checksums/checksums.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.7/checksums/checksums.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/8.7/checksums/md5-checksums.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.7/checksums/md5-checksums.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/8.7/checksums/sha1-checksums.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.7/checksums/sha1-checksums.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.7/executionHistory/executionHistory.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.7/executionHistory/executionHistory.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.7/executionHistory/executionHistory.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.7/executionHistory/executionHistory.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.7/fileHashes/fileHashes.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.7/fileHashes/fileHashes.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.7/fileHashes/fileHashes.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.7/fileHashes/fileHashes.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.7/fileHashes/resourceHashesCache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.7/fileHashes/resourceHashesCache.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/outputFiles.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/buildOutputCleanup/outputFiles.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/file-system.probe" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/file-system.probe" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/workspace-id.txt.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/workspace-id.txt.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/tmp/compileJava/compileTransaction/stash-dir/SimulationService.class.uniqueId1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/classes/java/main/com/example/floodmonitor/controller/StationController.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/java/main/com/example/floodmonitor/controller/StationController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/classes/java/main/com/example/floodmonitor/model/Station.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/java/main/com/example/floodmonitor/model/Station.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/classes/java/main/com/example/floodmonitor/service/SimulationService.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/java/main/com/example/floodmonitor/service/SimulationService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/classes/java/test/com/example/floodmonitor/StationControllerTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/java/test/com/example/floodmonitor/StationControllerTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/libs/floodmonitor-0.0.1-SNAPSHOT-plain.jar" beforeDir="false" afterPath="$PROJECT_DIR$/build/libs/floodmonitor-0.0.1-SNAPSHOT-plain.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/libs/floodmonitor-0.0.1-SNAPSHOT.jar" beforeDir="false" afterPath="$PROJECT_DIR$/build/libs/floodmonitor-0.0.1-SNAPSHOT.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/reports/problems/problems-report.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/static/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/static/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/tmp/bootJar/MANIFEST.MF" beforeDir="false" afterPath="$PROJECT_DIR$/build/tmp/bootJar/MANIFEST.MF" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/tmp/compileJava/compileTransaction/stash-dir/StationController.class.uniqueId0" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/tmp/compileJava/previous-compilation-data.bin" beforeDir="false" afterPath="$PROJECT_DIR$/build/tmp/compileJava/previous-compilation-data.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/tmp/compileTestJava/previous-compilation-data.bin" beforeDir="false" afterPath="$PROJECT_DIR$/build/tmp/compileTestJava/previous-compilation-data.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/screenshots/webclient-overview.png" beforeDir="false" afterPath="$PROJECT_DIR$/docs/screenshots/webclient-overview.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/floodmonitor/controller/StationController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/floodmonitor/controller/StationController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/floodmonitor/model/Station.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/floodmonitor/model/Station.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/floodmonitor/service/SimulationService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/floodmonitor/service/SimulationService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/static/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/static/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/example/floodmonitor/StationControllerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/example/floodmonitor/StationControllerTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -82,60 +106,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.000000692777587" />
-      <entry key="S60" value="1.0039807997005663" />
-      <entry key="M2" value="1.434504161645302" />
-      <entry key="M5" value="12.064082293781404" />
-      <entry key="M10" value="57.51836592964315" />
-      <entry key="M15" value="118.14563397348668" />
-      <entry key="M30" value="282.6671269908639" />
-      <entry key="H1" value="495.00768286431185" />
-      <entry key="H2" value="704.7684637903118" />
-      <entry key="H4" value="865.5845688707941" />
-      <entry key="D1" value="1046.2082426249726" />
-      <entry key="W1" value="1082.7312073159858" />
+      <entry key="MS500" value="1.0000182214841777" />
+      <entry key="S2" value="1.065335006263014" />
+      <entry key="S5" value="1.3358061359929678" />
+      <entry key="S10" value="1.5954777043223154" />
+      <entry key="S30" value="3.9015436054803727" />
+      <entry key="S60" value="9.762672086853572" />
+      <entry key="M2" value="17.7065495588997" />
+      <entry key="M5" value="31.71425001222964" />
+      <entry key="M10" value="70.47306256799274" />
+      <entry key="M15" value="125.31881356147959" />
+      <entry key="M30" value="285.1703771800092" />
+      <entry key="H1" value="501.13770137603234" />
+      <entry key="H2" value="718.5375337509499" />
+      <entry key="H4" value="886.7370088771477" />
+      <entry key="D1" value="1076.8145134023828" />
+      <entry key="W1" value="1115.377118272205" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
-      <entry key="S5" value="3.340145379708124E-157" />
-      <entry key="S10" value="5.779399086157705E-79" />
-      <entry key="S30" value="8.329665502790442E-27" />
-      <entry key="S60" value="9.126700117123592E-14" />
-      <entry key="M2" value="3.0210428856838153E-7" />
-      <entry key="M5" value="0.002466492890844109" />
-      <entry key="M10" value="0.050608309586418" />
-      <entry key="M15" value="0.15905417756154885" />
-      <entry key="M30" value="1.0874429064323896" />
-      <entry key="H1" value="4.887939908802816" />
-      <entry key="H2" value="11.45234514042626" />
-      <entry key="H4" value="17.82782664097705" />
-      <entry key="D1" value="25.956157070258172" />
-      <entry key="W1" value="27.698096273219246" />
+      <entry key="S5" value="3.5546031740590536E-174" />
+      <entry key="S10" value="1.8853655279703673E-87" />
+      <entry key="S30" value="1.2353741817706817E-29" />
+      <entry key="S60" value="3.51478901467879E-15" />
+      <entry key="M2" value="5.9285656061862186E-8" />
+      <entry key="M5" value="0.001285869703373844" />
+      <entry key="M10" value="0.03654099587193947" />
+      <entry key="M15" value="0.12801202833701336" />
+      <entry key="M30" value="0.9755719705103678" />
+      <entry key="H1" value="4.629693952810476" />
+      <entry key="H2" value="11.14570746652914" />
+      <entry key="H4" value="17.587536367989312" />
+      <entry key="D1" value="25.897519053567986" />
+      <entry key="W1" value="27.689148568870035" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9201876506248751" />
-      <entry key="MS500" value="0.9835020740262483" />
-      <entry key="S2" value="0.9958497530944581" />
-      <entry key="S5" value="0.9983378297043665" />
-      <entry key="S10" value="0.999168569213607" />
-      <entry key="S30" value="0.9997234705186836" />
-      <entry key="S60" value="1.0038354852569862" />
-      <entry key="M2" value="1.4341023414147205" />
-      <entry key="M5" value="12.063741240072806" />
-      <entry key="M10" value="57.56320209125797" />
-      <entry key="M15" value="118.29754548744332" />
-      <entry key="M30" value="283.74534818034516" />
-      <entry key="H1" value="499.88402077249503" />
-      <entry key="H2" value="716.2097466271115" />
-      <entry key="H4" value="883.4044227105863" />
-      <entry key="D1" value="1072.162563414841" />
-      <entry key="W1" value="1110.429025876651" />
+      <entry key="MS100" value="2.7456263395257943E-24" />
+      <entry key="MS500" value="2.378850707844554E-5" />
+      <entry key="S2" value="0.1121463482039459" />
+      <entry key="S5" value="0.629169960461554" />
+      <entry key="S10" value="1.1365146406904394" />
+      <entry key="S30" value="3.703877315314652" />
+      <entry key="S60" value="9.645717630440737" />
+      <entry key="M2" value="17.639125250135987" />
+      <entry key="M5" value="31.68393891155394" />
+      <entry key="M10" value="70.48971208722232" />
+      <entry key="M15" value="125.43043749285182" />
+      <entry key="M30" value="286.13227502567605" />
+      <entry key="H1" value="505.753684846938" />
+      <entry key="H2" value="729.671109082951" />
+      <entry key="H4" value="904.315995558072" />
+      <entry key="D1" value="1102.710086080187" />
+      <entry key="W1" value="1143.065972893133" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -150,40 +174,44 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "Gradle.Build GK71_DEZSYS_Floodmonitor.executor": "Run",
-    "Gradle.GK71_DEZSYS_Floodmonitor [bootRun].executor": "Run",
-    "Gradle.GK71_DEZSYS_Floodmonitor [build].executor": "Run",
-    "Gradle.StationControllerTest.executor": "Run",
-    "Gradle.Upgrade Gradle wrapper.executor": "Run",
-    "RequestMappingsPanelOrder0": "0",
-    "RequestMappingsPanelOrder1": "1",
-    "RequestMappingsPanelWidth0": "75",
-    "RequestMappingsPanelWidth1": "75",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "Spring Boot.FloodMonitorApplication.executor": "Run",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
-    "junie.onboarding.icon.badge.shown": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/oli/Nextcloud/Schule/SEW Projekte/GK71_DEZSYS_Floodmonitor",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "reference.settingsdialog.project.gradle",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Gradle.Build GK71_DEZSYS_Floodmonitor.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.GK71_DEZSYS_Floodmonitor [bootRun].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.GK71_DEZSYS_Floodmonitor [build].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.StationControllerTest.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Upgrade Gradle wrapper.executor&quot;: &quot;Run&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;Spring Boot.FloodMonitorApplication.executor&quot;: &quot;Run&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/oli/Nextcloud/Schule/4. Klasse/WiSe/INSY/JDBC&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settingsdialog.project.gradle&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
+  <component name="PyDebuggerOptionsProvider">
+    <option name="myDebuggerBackend" value="DEBUGPY" />
+  </component>
   <component name="RunManager" selected="Gradle.GK71_DEZSYS_Floodmonitor [bootRun]">
     <configuration name="GK71_DEZSYS_Floodmonitor [bootRun]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
@@ -291,8 +319,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.353" />
       </set>
     </attachedChunks>
   </component>
@@ -308,6 +336,10 @@
       <workItem from="1792437178677" duration="3521000" />
       <workItem from="1792441647102" duration="794000" />
       <workItem from="1792444771525" duration="7000" />
+      <workItem from="1792524530415" duration="1838000" />
+      <workItem from="1793805076647" duration="41000" />
+      <workItem from="1795461430016" duration="787000" />
+      <workItem from="1795548815580" duration="1278000" />
     </task>
     <task id="LOCAL-00001" summary="Finally added correct 404 Error message when requesting a not existing station.&#10;Added a POST endpoint that receives a new station in JSON and adds it to the list of in mem. Stations.&#10;For this the SimulationService.class had to change quite a lot to accommodate the new changes.&#10;Added a List of stations field and changes the methods to interact with this new field.&#10;Also used a Stream to generate each station.&#10;also simplified the GET for all stations as it now just returns the list.">
       <option name="closed" value="true" />
@@ -330,7 +362,8 @@
     <MESSAGE value="Generated WEB interface using Github Copilot. pulls data from the REST API" />
     <MESSAGE value="Implemented Auto-updating values for all stations" />
     <MESSAGE value="Changed the webpage and backend to not refresh the site when updating the data instead just updating the html and js" />
-    <option name="LAST_COMMIT_MESSAGE" value="Changed the webpage and backend to not refresh the site when updating the data instead just updating the html and js" />
+    <MESSAGE value="Implemented gloab error response page and 404 specific error page" />
+    <option name="LAST_COMMIT_MESSAGE" value="Implemented gloab error response page and 404 specific error page" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

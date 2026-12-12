@@ -1,0 +1,9 @@
+build/
+.gradle/
+*.class
+.idea/
+*.iml
+.vscode/
+client/generated/
+client/.venv/
+__pycache__/

@@ -1,76 +1,93 @@
 package com.example.floodmonitor.service;
 
+import com.example.floodmonitor.model.Measurement;
 import com.example.floodmonitor.model.Station;
+import com.example.floodmonitor.repository.MeasurementRepository;
+import com.example.floodmonitor.repository.StationRepository;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Service;
 
-import java.time.LocalDateTime;
-import java.time.format.DateTimeFormatter;
+import java.time.Clock;
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Random;
+import java.util.concurrent.CopyOnWriteArrayList;
 
+/**
+ * Die eine, zentrale Simulation. Erzeugt alle {@code simulation.interval} ms für jede aktive,
+ * nicht ausgefallene Station eine neue Messung, speichert sie und benachrichtigt alle Listener.
+ * Neue Abonnenten (gRPC) melden sich nur als Listener an und starten keinen eigenen Simulator.
+ */
 @Service
 public class SimulationService {
 
-    private static final String[] STATION_NAMES = {
-        "Station Vienna", "Station Linz", "Station Salzburg",
-        "Station Graz", "Station Innsbruck"
-    };
+    private static final Logger log = LoggerFactory.getLogger(SimulationService.class);
 
-    private final Random random = new Random();
-    private final List<Station> stations = new ArrayList<>();
-    private int nextStationId = STATION_NAMES.length + 1;
+    private final StationRepository stationRepository;
+    private final MeasurementRepository measurementRepository;
+    private final MeasurementSimulator simulator;
+    private final Clock clock;
+    private final boolean enabled;
+    private final List<MeasurementListener> listeners = new CopyOnWriteArrayList<>();
 
-    public SimulationService() {
-        for (int i = 0; i < STATION_NAMES.length; i++) {
-            stations.add(createStation(String.valueOf(i + 1), STATION_NAMES[i]));
+    public SimulationService(StationRepository stationRepository,
+                             MeasurementRepository measurementRepository,
+                             MeasurementSimulator simulator,
+                             Clock clock,
+                             @Value("${simulation.enabled:true}") boolean enabled) {
+        this.stationRepository = stationRepository;
+        this.measurementRepository = measurementRepository;
+        this.simulator = simulator;
+        this.clock = clock;
+        this.enabled = enabled;
+    }
+
+    @Scheduled(fixedRateString = "${simulation.interval:10000}")
+    public void scheduledTick() {
+        if (enabled) {
+            tick();
         }
     }
 
-    public List<Station> generateStations() {
-        return List.copyOf(stations);
-    }
-
-    public Station generateStation(int stationNum) {
-        String id = String.valueOf(stationNum);
-        return stations.stream()
-            .filter(station -> station.getId().equals(id))
-            .findFirst()
-            .orElse(null);
-    }
-
-    public Station addStation(Station station) {
-        station.setId(String.valueOf(nextStationId++));
-        stations.add(station);
-        return station;
-    }
-
-    public int getCount() {
-        return stations.size();
-    }
-
-    @Scheduled(fixedRate = 1000)
-    public void updateStations() {
-        for (Station station : stations) {
-            updateStationValues(station);
+    /** Ein Simulationsschritt für alle Stationen. Public, damit Tests ihn gezielt auslösen können. */
+    public synchronized List<Measurement> tick() {
+        List<Measurement> created = new ArrayList<>();
+        for (Station station : stationRepository.findAll()) {
+            if (!station.isOperational()) {
+                continue;
+            }
+            Measurement previous = measurementRepository.findLatest(station.getId()).orElse(null);
+            Measurement next = simulator.next(station, previous, clock.instant());
+            station.setStatus(next.getStatus());
+            created.add(storeAndPublish(next));
         }
+        return created;
     }
 
-    private Station createStation(String id, String stationName) {
-        Station station = new Station();
-        station.setId(id);
-        station.setStationName(stationName);
-        updateStationValues(station);
-        station.setUnit("m");
-        return station;
+    /** Speichert eine Messung und schickt sie an alle registrierten Listener. */
+    public Measurement storeAndPublish(Measurement measurement) {
+        measurementRepository.save(measurement);
+        for (MeasurementListener listener : listeners) {
+            try {
+                listener.onMeasurement(measurement);
+            } catch (RuntimeException e) {
+                log.warn("MeasurementListener failed: {}", e.getMessage());
+            }
+        }
+        return measurement;
     }
 
-    private void updateStationValues(Station station) {
-        String timestamp = LocalDateTime.now().format(DateTimeFormatter.ISO_LOCAL_DATE_TIME);
-        station.setTimestamp(timestamp);
-        station.setWaterLevel(Math.round((0.5 + random.nextDouble() * 4.5) * 100.0) / 100.0);
-        station.setWaterTemperature(Math.round((4.0 + random.nextDouble() * 16.0) * 10.0) / 10.0);
-        station.setWaterflow(Math.round((random.nextDouble() * 25) * 10.0) / 10.0);
+    public void addListener(MeasurementListener listener) {
+        listeners.add(listener);
+    }
+
+    public void removeListener(MeasurementListener listener) {
+        listeners.remove(listener);
+    }
+
+    public int getListenerCount() {
+        return listeners.size();
     }
 }
